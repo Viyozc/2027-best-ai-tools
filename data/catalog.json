@@ -1,0 +1,714 @@
+{
+  "list_name": "2027 Best AI Tools",
+  "updated_at": "2026-12-03",
+  "link_check_note": "Official URLs were requested with curl (-L, 15s timeout) on 2026-12-03. Entries with HTTP 404 were omitted or replaced. Some vendors return HTTP 403 to bots but work in a normal browser.",
+  "mainstream": [
+    {
+      "category": "chat-assistants",
+      "category_title": "Chat assistants & general-purpose LLMs",
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "url": "https://openai.com/chatgpt/",
+          "description": "OpenAI’s conversational assistant for text, reasoning, coding, image input, and custom GPTs."
+        },
+        {
+          "name": "Claude",
+          "url": "https://www.anthropic.com/claude",
+          "description": "Anthropic’s assistant family for long-context chat, analysis, coding, and document work."
+        },
+        {
+          "name": "Gemini",
+          "url": "https://gemini.google.com/",
+          "description": "Google’s multimodal assistant integrated with Search, Workspace, and developer APIs."
+        },
+        {
+          "name": "Grok",
+          "url": "https://grok.com/",
+          "description": "xAI’s chat assistant with web/X context and image understanding on grok.com."
+        },
+        {
+          "name": "Microsoft Copilot",
+          "url": "https://copilot.microsoft.com/",
+          "description": "Microsoft’s consumer copilot for chat, search, and image creation across Microsoft surfaces."
+        },
+        {
+          "name": "Meta AI",
+          "url": "https://ai.meta.com/",
+          "description": "Meta’s assistant across apps and meta.ai for text and image generation."
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/",
+          "description": "European AI lab offering open and commercial models plus Le Chat."
+        },
+        {
+          "name": "DeepSeek",
+          "url": "https://www.deepseek.com/",
+          "description": "DeepSeek chat and open-weight models focused on reasoning and coding."
+        },
+        {
+          "name": "Cohere",
+          "url": "https://www.cohere.com/",
+          "description": "Enterprise NLP platform for retrieval, classification, reranking, and command models."
+        },
+        {
+          "name": "Pi",
+          "url": "https://pi.ai/",
+          "description": "Inflection’s personal conversational assistant (pi.ai)."
+        },
+        {
+          "name": "Character.AI",
+          "url": "https://character.ai/",
+          "description": "User-created character chatbots and roleplay conversations."
+        }
+      ]
+    },
+    {
+      "category": "coding",
+      "category_title": "Coding & developer tools",
+      "tools": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/",
+          "description": "AI-native code editor with agentic edits, chat, and multi-file refactors."
+        },
+        {
+          "name": "GitHub Copilot",
+          "url": "https://github.com/features/copilot",
+          "description": "AI pair programmer inside IDEs and GitHub for completions, chat, and PR summaries."
+        },
+        {
+          "name": "Codeium",
+          "url": "https://codeium.com/",
+          "description": "Free-tier AI autocomplete and chat extension for many IDEs."
+        },
+        {
+          "name": "Tabnine",
+          "url": "https://tabnine.com/",
+          "description": "AI code completion with optional private, air-gapped deployment."
+        },
+        {
+          "name": "Windsurf",
+          "url": "https://windsurf.com/",
+          "description": "Codeium’s agentic IDE with flows across the codebase."
+        },
+        {
+          "name": "Cline",
+          "url": "https://cline.bot/",
+          "description": "VS Code autonomous coding agent that runs terminal commands with approval."
+        },
+        {
+          "name": "Sourcegraph Cody",
+          "url": "https://sourcegraph.com/cody",
+          "description": "Codebase-aware AI chat, search, and edits for enterprise repos."
+        },
+        {
+          "name": "JetBrains AI",
+          "url": "https://www.jetbrains.com/ai/",
+          "description": "AI assistant built into JetBrains IDEs for chat, tests, and refactors."
+        },
+        {
+          "name": "Amazon Q Developer",
+          "url": "https://aws.amazon.com/q/",
+          "description": "AWS coding assistant for IDE chat, transformations, and AWS guidance."
+        },
+        {
+          "name": "v0",
+          "url": "https://v0.dev/",
+          "description": "Vercel’s UI generator that outputs React and Tailwind components from prompts."
+        },
+        {
+          "name": "bolt.new",
+          "url": "https://bolt.new/",
+          "description": "StackBlitz in-browser agent for scaffolding full-stack apps from chat."
+        },
+        {
+          "name": "Replit",
+          "url": "https://replit.com/",
+          "description": "Cloud IDE with AI agent for building, deploying, and iterating on apps."
+        }
+      ]
+    },
+    {
+      "category": "writing",
+      "category_title": "Writing & content",
+      "tools": [
+        {
+          "name": "Notion AI",
+          "url": "https://www.notion.so/product/ai",
+          "description": "Writing, summarization, and Q&A inside Notion pages and databases."
+        },
+        {
+          "name": "Grammarly",
+          "url": "https://www.grammarly.com/ai",
+          "description": "AI writing assistance for tone, clarity, grammar, and generative drafts."
+        },
+        {
+          "name": "Jasper",
+          "url": "https://www.jasper.ai/",
+          "description": "Marketing copy and campaign content workflows for teams."
+        },
+        {
+          "name": "Copy.ai",
+          "url": "https://www.copy.ai/",
+          "description": "GTM and marketing copy generation with brand voice controls."
+        },
+        {
+          "name": "Writesonic",
+          "url": "https://www.writesonic.com/",
+          "description": "SEO articles, ads, and landing-page copy with AI workflows."
+        },
+        {
+          "name": "Gamma",
+          "url": "https://gamma.app/",
+          "description": "AI-assisted presentations, documents, and simple sites from outlines."
+        },
+        {
+          "name": "Descript",
+          "url": "https://www.descript.com/",
+          "description": "Text-based audio and video editing with AI voice, filler removal, and captions."
+        }
+      ]
+    },
+    {
+      "category": "image",
+      "category_title": "Image & design",
+      "tools": [
+        {
+          "name": "Midjourney",
+          "url": "https://www.midjourney.com/",
+          "description": "Discord and web image generation known for stylized, high-quality visuals."
+        },
+        {
+          "name": "Adobe Firefly",
+          "url": "https://firefly.adobe.com/",
+          "description": "Adobe’s generative image, fill, and text effects inside Creative Cloud."
+        },
+        {
+          "name": "Google ImageFX",
+          "url": "https://labs.google/fx/tools/image-fx",
+          "description": "Google Labs text-to-image experimentation with prompt guidance."
+        },
+        {
+          "name": "Ideogram",
+          "url": "https://ideogram.ai/",
+          "description": "Text-to-image model with strong typography in scenes."
+        },
+        {
+          "name": "Leonardo",
+          "url": "https://leonardo.ai/",
+          "description": "Web studio for game and design assets with fine-tuned image models."
+        },
+        {
+          "name": "Stability AI",
+          "url": "https://stability.ai/",
+          "description": "Stable Diffusion family and APIs for image, video, and audio generation."
+        },
+        {
+          "name": "Black Forest Labs",
+          "url": "https://blackforestlabs.ai/",
+          "description": "Creators of the FLUX image models and BFL API."
+        },
+        {
+          "name": "Canva",
+          "url": "https://www.canva.com/",
+          "description": "Design suite with Magic Media and AI layout, photo, and writing tools."
+        },
+        {
+          "name": "Figma AI",
+          "url": "https://www.figma.com/ai/",
+          "description": "Figma features for generating, renaming, and searching design layers."
+        },
+        {
+          "name": "Framer AI",
+          "url": "https://www.framer.com/ai/",
+          "description": "Generate and iterate marketing sites from prompts in Framer."
+        },
+        {
+          "name": "Clipdrop",
+          "url": "https://clipdrop.co/",
+          "description": "Stability’s suite for cleanup, relighting, upscale, and background removal."
+        },
+        {
+          "name": "Topaz Photo AI",
+          "url": "https://www.topazlabs.com/",
+          "description": "Desktop upscaling, denoise, and sharpen using ML models."
+        },
+        {
+          "name": "ComfyUI",
+          "url": "https://www.comfy.org/",
+          "description": "Node-based open interface for running diffusion and custom image pipelines."
+        }
+      ]
+    },
+    {
+      "category": "video",
+      "category_title": "Video & avatars",
+      "tools": [
+        {
+          "name": "OpenAI Sora",
+          "url": "https://openai.com/sora/",
+          "description": "OpenAI’s text-to-video model and sora.com creation experience."
+        },
+        {
+          "name": "Runway",
+          "url": "https://runwayml.com/",
+          "description": "Gen-3 video generation, inpainting, and motion tools for creators."
+        },
+        {
+          "name": "Pika",
+          "url": "https://www.pika.art/",
+          "description": "Short-form text and image-to-video generation with scene controls."
+        },
+        {
+          "name": "Kling AI",
+          "url": "https://klingai.com/",
+          "description": "Kuaishou’s video generation platform for cinematic clips."
+        },
+        {
+          "name": "Luma Dream Machine",
+          "url": "https://lumalabs.ai/dream-machine",
+          "description": "Luma’s text- and image-to-video model with camera motion."
+        },
+        {
+          "name": "HeyGen",
+          "url": "https://www.heygen.com/",
+          "description": "Avatar presenters and translated lip-sync video from scripts."
+        },
+        {
+          "name": "Synthesia",
+          "url": "https://synthesia.io/",
+          "description": "AI avatar videos for training, internal comms, and localization."
+        },
+        {
+          "name": "D-ID",
+          "url": "https://www.d-id.com/",
+          "description": "Talking-head video from photos plus Creative Reality Studio API."
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/",
+          "description": "Hailuo and other multimodal models including video generation."
+        },
+        {
+          "name": "Loom",
+          "url": "https://www.loom.com/",
+          "description": "Async video messaging with AI titles, chapters, and summaries."
+        }
+      ]
+    },
+    {
+      "category": "audio",
+      "category_title": "Audio, voice & music",
+      "tools": [
+        {
+          "name": "ElevenLabs",
+          "url": "https://elevenlabs.io/",
+          "description": "Realistic text-to-speech, voice cloning, dubbing, and sound effects."
+        },
+        {
+          "name": "Suno",
+          "url": "https://suno.com/",
+          "description": "Full songs with vocals from text prompts and lyric editing."
+        },
+        {
+          "name": "Udio",
+          "url": "https://udio.com/",
+          "description": "AI music generation with style and section controls."
+        },
+        {
+          "name": "Fish Audio",
+          "url": "https://fish.audio/",
+          "description": "Multilingual voice synthesis and voice-design APIs."
+        },
+        {
+          "name": "AssemblyAI",
+          "url": "https://www.assemblyai.com/",
+          "description": "Speech-to-text API with summarization, topic detection, and PII redaction."
+        }
+      ]
+    },
+    {
+      "category": "research",
+      "category_title": "Research, search & knowledge",
+      "tools": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/",
+          "description": "Answer engine with cited web sources and follow-up threads."
+        },
+        {
+          "name": "NotebookLM",
+          "url": "https://notebooklm.google/",
+          "description": "Google notebook that grounds answers in your uploaded sources."
+        },
+        {
+          "name": "Google AI Studio",
+          "url": "https://aistudio.google.com/",
+          "description": "Prototype with Gemini models, prompts, and multimodal APIs."
+        },
+        {
+          "name": "Elicit",
+          "url": "https://elicit.com/",
+          "description": "Research assistant that finds and summarizes academic papers."
+        },
+        {
+          "name": "Exa",
+          "url": "https://exa.ai/",
+          "description": "Neural search API built for LLM agents and retrieval workflows."
+        },
+        {
+          "name": "Tavily",
+          "url": "https://tavily.com/",
+          "description": "Search API tuned for RAG pipelines and autonomous agents."
+        },
+        {
+          "name": "Jina AI",
+          "url": "https://www.jina.ai/",
+          "description": "Embeddings, rerankers, and Reader API for grounding LLMs."
+        },
+        {
+          "name": "You.com",
+          "url": "https://you.com/",
+          "description": "AI search and agents with customizable modes and APIs."
+        },
+        {
+          "name": "Phind",
+          "url": "https://www.phind.com/",
+          "description": "Developer-focused search assistant with code-centric answers."
+        }
+      ]
+    },
+    {
+      "category": "productivity",
+      "category_title": "Productivity & workspace",
+      "tools": [
+        {
+          "name": "Notion",
+          "url": "https://www.notion.so/",
+          "description": "Workspace for docs, wikis, and projects with built-in Notion AI."
+        },
+        {
+          "name": "Slack AI",
+          "url": "https://slack.com/features/ai",
+          "description": "Summaries, search answers, and channel recaps inside Slack."
+        },
+        {
+          "name": "Otter.ai",
+          "url": "https://otter.ai/",
+          "description": "Meeting transcription, summaries, and action items."
+        },
+        {
+          "name": "Fireflies.ai",
+          "url": "https://fireflies.ai/",
+          "description": "AI notetaker that joins calls and indexes conversational search."
+        },
+        {
+          "name": "Raycast AI",
+          "url": "https://raycast.com/ai",
+          "description": "Launcher shortcuts that pipe commands into multiple chat models."
+        },
+        {
+          "name": "mem.ai",
+          "url": "https://mem.ai/",
+          "description": "Self-organizing notes with AI search and meeting capture."
+        },
+        {
+          "name": "Zapier AI",
+          "url": "https://zapier.com/ai",
+          "description": "Natural-language workflow builder and AI actions across integrations."
+        },
+        {
+          "name": "n8n",
+          "url": "https://www.n8n.io/",
+          "description": "Workflow automation with AI nodes and self-hosting for agents."
+        }
+      ]
+    },
+    {
+      "category": "marketing-seo",
+      "category_title": "Marketing, sales & SEO",
+      "tools": [
+        {
+          "name": "Google Search Console",
+          "url": "https://search.google.com/search-console",
+          "description": "Free Google search performance, indexing, and enhancement reports."
+        }
+      ]
+    },
+    {
+      "category": "platforms",
+      "category_title": "Platforms, APIs & MLOps",
+      "tools": [
+        {
+          "name": "OpenAI Platform",
+          "url": "https://platform.openai.com/",
+          "description": "APIs for GPT, embeddings, images, audio, and fine-tuning."
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/",
+          "description": "Model hub, datasets, Spaces demos, and Inference Endpoints."
+        },
+        {
+          "name": "Replicate",
+          "url": "https://replicate.com/",
+          "description": "Run open-source models via HTTP API without managing GPUs."
+        },
+        {
+          "name": "Together AI",
+          "url": "https://together.ai/",
+          "description": "Hosted open models for chat, vision, and fine-tuning."
+        },
+        {
+          "name": "Groq",
+          "url": "https://groq.com/",
+          "description": "Low-latency LPU inference for open and partner models."
+        },
+        {
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai/",
+          "description": "Unified API routing across many commercial and open models."
+        },
+        {
+          "name": "fal",
+          "url": "https://fal.ai/",
+          "description": "Serverless GPU API for diffusion, video, and custom models."
+        },
+        {
+          "name": "LangChain",
+          "url": "https://www.langchain.com/",
+          "description": "Framework and LangGraph for building LLM agents and RAG apps."
+        },
+        {
+          "name": "Langfuse",
+          "url": "https://www.langfuse.com/",
+          "description": "Open-source LLM engineering platform for traces, evals, and prompts."
+        },
+        {
+          "name": "Vercel AI SDK",
+          "url": "https://sdk.vercel.ai/",
+          "description": "TypeScript toolkit for streaming UI and multi-provider AI apps."
+        },
+        {
+          "name": "NVIDIA AI",
+          "url": "https://www.nvidia.com/en-us/ai/",
+          "description": "Enterprise AI software, NIM microservices, and GPU cloud resources."
+        }
+      ]
+    }
+  ],
+  "maintainer_ai_tools": [
+    {
+      "category": "chat-assistants",
+      "name": "Jev AI Tools",
+      "url": "https://jevaitools.com/",
+      "description": "Independent directory of 561 Jev AI / TypeSafe System One SDKs, agents, and tooling projects."
+    },
+    {
+      "category": "writing",
+      "name": "AI Storybook",
+      "url": "https://aistorybook.app/",
+      "description": "Age-appropriate illustrated short stories for kids from topic and character prompts."
+    },
+    {
+      "category": "writing",
+      "name": "Kid Story",
+      "url": "https://aikidstory.app/",
+      "description": "Turn a toy photo into a consistent storybook character with illustrated pages for ages 2–6."
+    },
+    {
+      "category": "writing",
+      "name": "PPT Canvas",
+      "url": "https://pptcanvas.com/",
+      "description": "Generate editable slide decks from one sentence with outlines, charts, and PPTX export."
+    },
+    {
+      "category": "writing",
+      "name": "Compare Text",
+      "url": "https://compare-text.online/",
+      "description": "Browser diff for two text versions; optional AI analysis when you opt in."
+    },
+    {
+      "category": "image",
+      "name": "RenderHarbor",
+      "url": "https://renderharbor.com/",
+      "description": "In-browser AI image studio: generate, edit, upscale, restore, and utility tools."
+    },
+    {
+      "category": "image",
+      "name": "Ai Graffiti",
+      "url": "https://aigraffiti.xyz/",
+      "description": "Street-style lettering and AI mural scenes with SVG and print-ready PNG export."
+    },
+    {
+      "category": "image",
+      "name": "AI Tattoo Generator",
+      "url": "https://aitattoogenerator.net/",
+      "description": "Text or photo to stencil-ready tattoo designs in multiple styles."
+    },
+    {
+      "category": "image",
+      "name": "Face Deep",
+      "url": "https://aifacedetector.me/",
+      "description": "On-device face shape analysis with hairstyle and makeup guidance; no signup."
+    },
+    {
+      "category": "image",
+      "name": "AI Detection Cleaner",
+      "url": "https://aidetectioncleaner.com/",
+      "description": "Strip C2PA, XMP, and other AI metadata from images locally in the browser."
+    },
+    {
+      "category": "video",
+      "name": "MakeYourViral",
+      "url": "https://makeyourviral.com/",
+      "description": "Viral AI video trend templates, prompts, and photo-to-short workflows."
+    },
+    {
+      "category": "research",
+      "name": "LLMPricing",
+      "url": "https://llmpricing.net/",
+      "description": "Compare major LLM API input/output prices and context windows in USD per million tokens."
+    },
+    {
+      "category": "research",
+      "name": "Best SEO Tool Directory",
+      "url": "https://bestseotool.co/",
+      "description": "Curated comparison of 49 SEO and AI visibility products by category and free tier."
+    },
+    {
+      "category": "research",
+      "name": "AI Resume Checker & Detector",
+      "url": "https://airesumedetector.app/",
+      "description": "Forensic resume scan for AI writing, hidden text, timeline issues, and quoted evidence."
+    },
+    {
+      "category": "marketing-seo",
+      "name": "Revlook",
+      "url": "https://revlook.app/",
+      "description": "Cross-border listing research plus vision AI diagnosis for Amazon and marketplace copy."
+    },
+    {
+      "category": "image",
+      "name": "StyleGPT",
+      "url": "https://stylegpt.app/",
+      "description": "Personal styling subscription with AI-curated outfits and virtual try-on previews."
+    },
+    {
+      "category": "productivity",
+      "name": "PlateFit",
+      "url": "https://platefit.app/",
+      "description": "High-protein meal planner that AI-structures weekly recipes and grocery lists."
+    },
+    {
+      "category": "productivity",
+      "name": "STRONGER 40+",
+      "url": "https://over40strength.cc/planner/",
+      "description": "Free AI workout planner for women over 40 based on a short strength assessment."
+    }
+  ],
+  "maintainer_other_tools": [
+    {
+      "name": "FortPirate",
+      "url": "https://fortpirate.com/",
+      "description": "Fortnite Pirate Shop Token calculators and guides (not affiliated with Epic Games)."
+    },
+    {
+      "name": "Fortnite Infinite",
+      "url": "https://fortniteinfinite.site/",
+      "description": "Unofficial fan guide for Fortnite Infinite Season 1 (not affiliated with Epic Games; trademarks belong to Epic)."
+    },
+    {
+      "name": "Image Combiner",
+      "url": "https://imgcombiner.com/",
+      "description": "Merge photos on an infinite canvas and export PNG, JPG, or WEBP in the browser."
+    },
+    {
+      "name": "BlockPoster",
+      "url": "https://blockposters.net/",
+      "description": "Tile a large image into printable A4 or Letter pages for DIY wall posters."
+    },
+    {
+      "name": "GridBead",
+      "url": "https://gridbead.com/",
+      "description": "Photo to Perler or Hama fuse-bead patterns with color shopping lists."
+    },
+    {
+      "name": "SVG Buddy",
+      "url": "https://svgbuddy.net/",
+      "description": "Client-side SVG, PNG, JPG, and WEBP conversion with batch ZIP export."
+    },
+    {
+      "name": "Normal Map Generator",
+      "url": "https://normalmapgen.org/",
+      "description": "Height map or photo to OpenGL/DirectX normal and PBR maps with local processing."
+    },
+    {
+      "name": "WhatsApp Audio Sticker Maker",
+      "url": "https://audiostickermaker.org/",
+      "description": "Build 512×512 stickers with sound for WhatsApp entirely in the browser."
+    },
+    {
+      "name": "Kinoify",
+      "url": "https://kinoify.com/",
+      "description": "Blur, mosaic, or cover watermarks in video locally via ffmpeg WebAssembly."
+    },
+    {
+      "name": "MonitorTester",
+      "url": "https://monitortester.com/",
+      "description": "Dead-pixel, uniformity, and ghosting test patterns in the browser."
+    },
+    {
+      "name": "MoveChecklist",
+      "url": "https://movechecklist.cc/",
+      "description": "Personalized moving-out checklist with timeline and deposit tips."
+    },
+    {
+      "name": "MP3 to MIDI",
+      "url": "https://mp3-midi.com/",
+      "description": "Polyphonic audio-to-MIDI in the browser using Spotify Basic Pitch locally."
+    },
+    {
+      "name": "CiteAnImage",
+      "url": "https://citeanimage.com/",
+      "description": "APA, MLA, Chicago, and Harvard citations for photos and AI-generated images."
+    },
+    {
+      "name": "Easy Memorize",
+      "url": "https://easymemorize.com/",
+      "description": "Active-recall stages for memorizing speeches and scripts in the browser."
+    },
+    {
+      "name": "WedQR",
+      "url": "https://wedqr.pics/",
+      "description": "Wedding photo sharing via print-ready QR table cards and guest uploads."
+    },
+    {
+      "name": "Advent With Friends",
+      "url": "https://adventwithfriends.site/",
+      "description": "Collaborative 24-door friends advent calendar with stickers and notes."
+    },
+    {
+      "name": "Enginillion",
+      "url": "https://enginillion.site/",
+      "description": "Free daily engineering trivia in the browser; no signup (independent project, not affiliated with other trivia brands)."
+    },
+    {
+      "name": "PlayTeal",
+      "url": "https://playteal.com/",
+      "description": "Daily browser trivia hub including Krillion and related guessing games."
+    },
+    {
+      "name": "Nail Design Maker",
+      "url": "https://naildesignmaker.com/",
+      "description": "Free 3D nail shape studio to preview colors and charms before a salon visit."
+    },
+    {
+      "name": "Tip Calculator",
+      "url": "https://tipcalc.cc/",
+      "description": "Instant tip and bill-split calculator with no signup."
+    }
+  ]
+}
