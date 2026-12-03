@@ -34,3 +34,15 @@ If a product is a calculator, game, checklist, or fan site without a core AI wor
 - Use sentence case in descriptions.
 - Prefer the vendor’s product name.
 - Mark maintainer-owned entries with `Maintainer` in the JSON file; in README they appear inline in the matching category.
+
+## Repository metadata (maintainers)
+
+If you have repo admin rights, set the public description and topics in GitHub Settings → General, or run:
+
+```bash
+gh repo edit Viyozc/2027-best-ai-tools \
+  --description "A curated, factual list of mainstream AI tools for 2027 — grouped by category, with verified links. Not sponsored rankings." \
+  --add-topic ai --add-topic artificial-intelligence --add-topic awesome-list \
+  --add-topic awesome --add-topic tools --add-topic curated-list \
+  --add-topic llm --add-topic productivity --add-topic machine-learning
+```
