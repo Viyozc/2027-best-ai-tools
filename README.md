@@ -196,6 +196,7 @@ These are useful browser tools from the same maintainer. They are **not** core A
 | Advent With Friends | [adventwithfriends.site](https://adventwithfriends.site/) | Collaborative 24-door advent calendar for friend groups. |
 | Enginillion | [enginillion.site](https://enginillion.site/) | Daily engineering trivia; independent project (not affiliated with other trivia brands). |
 | PlayTeal | [playteal.com](https://playteal.com/) | Daily browser trivia hub including Krillion. |
+| Daily Unlimited | [dailyunlimited.org](https://dailyunlimited.org/) | Free daily games hub of browser puzzles and daily challenges, including games like Krillion. |
 | Nail Design Maker | [naildesignmaker.com](https://naildesignmaker.com/) | 3D nail preview studio. |
 | Tip Calculator | [tipcalc.cc](https://tipcalc.cc/) | Tip and bill-split calculator with no signup. |
 
