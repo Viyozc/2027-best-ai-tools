@@ -199,6 +199,8 @@ These are useful browser tools from the same maintainer. They are **not** core A
 | Daily Unlimited | [dailyunlimited.org](https://dailyunlimited.org/) | Free daily games hub of browser puzzles and daily challenges, including games like Krillion. |
 | Nail Design Maker | [naildesignmaker.com](https://naildesignmaker.com/) | 3D nail preview studio. |
 | Tip Calculator | [tipcalc.cc](https://tipcalc.cc/) | Tip and bill-split calculator with no signup. |
+| HeadBopGIF | [headbopgif.org](https://headbopgif.org/) | Free browser Head Bop animation maker: turns 1–5 photos into beat-synced headbop GIFs, 720p MP4s, or #00FF00 green-screen overlays. |
+| Classillion | [classillion.com](https://classillion.com/) | Free daily school and campus trivia game where the rarest right answer scores the most. |
 
 ---
 
