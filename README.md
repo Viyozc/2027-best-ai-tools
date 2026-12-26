@@ -182,6 +182,7 @@ These are useful browser tools from the same maintainer. They are **not** core A
 | Fortnite Infinite | [fortniteinfinite.site](https://fortniteinfinite.site/) | **Unofficial fan site**, not affiliated with Epic Games; Season 1 portal codes and map notes (distinct from FortPirate). |
 | Image Combiner | [imgcombiner.com](https://imgcombiner.com/) | Merge photos on an infinite canvas; export PNG, JPG, or WEBP locally. |
 | BlockPoster | [blockposters.net](https://blockposters.net/) | Tile images into printable poster pages for home printers. |
+| StitchGrid | [DMC floss calculator](https://crostitchpattern.com/dmc-floss-calculator) | Estimate skeins by shade, subtract stock and export a shopping list as CSV. |
 | GridBead | [gridbead.com](https://gridbead.com/) | Fuse-bead patterns with official Perler/Hama/Artkal color codes. |
 | SVG Buddy | [svgbuddy.net](https://svgbuddy.net/) | Client-side vector and raster conversions with ZIP batch export. |
 | Normal Map Generator | [normalmapgen.org](https://normalmapgen.org/) | PBR map extraction with local processing (mathematical DSP, not a cloud LLM). |
@@ -201,6 +202,16 @@ These are useful browser tools from the same maintainer. They are **not** core A
 | Tip Calculator | [tipcalc.cc](https://tipcalc.cc/) | Tip and bill-split calculator with no signup. |
 | HeadBopGIF | [headbopgif.org](https://headbopgif.org/) | Free browser Head Bop animation maker: turns 1–5 photos into beat-synced headbop GIFs, 720p MP4s, or #00FF00 green-screen overlays. |
 | Classillion | [classillion.com](https://classillion.com/) | Free daily school and campus trivia game where the rarest right answer scores the most. |
+
+### Five short checks before starting a project
+
+These examples use tools maintained by this repository’s owner. Use a test file first to see whether the output suits your workflow.
+
+- **Plan a thread purchase.** In the [floss calculator](https://crostitchpattern.com/dmc-floss-calculator#chart=550:5000), try 5,000 stitches of DMC 550 on 14-count fabric with two strands and a 15% allowance. The estimate rounds up to four skeins. Enter one in stock and the shopping list drops to three.
+- **Check a retouch.** Open two copies of the same photo in the [comparison slider](https://imgcombiner.com/before-after-image-comparison), one edited and one original. Align a fixed detail such as a window corner, then slide across it. A jumping edge means the crops differ. The exported image keeps the chosen split as a still.
+- **Check surface relief.** Try a grayscale image with a raised white shape in the [height map converter](https://normalmapgen.org/height-map-to-normal-map). If the top and bottom edges catch light on the wrong side in your renderer, compare the +Y and −Y settings before changing strength.
+- **Check a recording.** Play four separated notes on one instrument. Run the recording through [WAV transcription](https://mp3-midi.com/wav-to-midi), then look for four note starts in the editor. Extra short notes near a release can come from overlapping tails. Shorten the sustain and compare a second take.
+- **Check a line drawing.** Use your own drawing in the [stencil maker](https://aitattoogenerator.net/tattoo-stencil-maker). Print the outline at the intended size and look at the narrowest gaps. If they close up, simplify those details in the original before exporting again.
 
 ---
 

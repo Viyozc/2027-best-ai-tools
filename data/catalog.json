@@ -1,6 +1,6 @@
 {
   "list_name": "2027 Best AI Tools",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-26",
   "link_check_note": "Official URLs were requested with curl (-L, 15s timeout) on 2026-12-03. Entries with HTTP 404 were omitted or replaced. Some vendors return HTTP 403 to bots but work in a normal browser.",
   "mainstream": [
     {
@@ -629,6 +629,11 @@
       "name": "BlockPoster",
       "url": "https://blockposters.net/",
       "description": "Tile a large image into printable A4 or Letter pages for DIY wall posters."
+    },
+    {
+      "name": "StitchGrid",
+      "url": "https://crostitchpattern.com/dmc-floss-calculator",
+      "description": "Estimate skeins by shade, subtract stock and export a shopping list as CSV."
     },
     {
       "name": "GridBead",
