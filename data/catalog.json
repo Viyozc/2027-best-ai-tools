@@ -326,6 +326,11 @@
           "name": "AssemblyAI",
           "url": "https://www.assemblyai.com/",
           "description": "Speech-to-text API with summarization, topic detection, and PII redaction."
+        },
+        {
+          "name": "HearYou Voice",
+          "url": "https://gethearyou.com",
+          "description": "Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app."
         }
       ]
     },
