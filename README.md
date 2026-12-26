@@ -122,6 +122,7 @@ Structured data for edits lives in [`data/catalog.json`](data/catalog.json).
 - [Udio](https://udio.com/) — AI music generation with style and section controls.
 - [Fish Audio](https://fish.audio/) — Multilingual voice synthesis and voice-design APIs.
 - [AssemblyAI](https://www.assemblyai.com/) — Speech-to-text API with summarization, topic detection, and PII redaction.
+- [HearYou Voice](https://gethearyou.com) — Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app.
 
 ## Research, search & knowledge
 
