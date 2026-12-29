@@ -143,6 +143,7 @@ Structured data for edits lives in [`data/catalog.json`](data/catalog.json).
 - [Notion](https://www.notion.so/) — Workspace for docs, wikis, and projects with built-in Notion AI.
 - [Slack AI](https://slack.com/features/ai) — Summaries, search answers, and channel recaps inside Slack.
 - [Otter.ai](https://otter.ai/) — Meeting transcription, summaries, and action items.
+- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - [Fireflies.ai](https://fireflies.ai/) — AI notetaker that joins calls and indexes conversational search.
 - [Raycast AI](https://raycast.com/ai) — Launcher shortcuts that pipe commands into multiple chat models.
 - [mem.ai](https://mem.ai/) — Self-organizing notes with AI search and meeting capture.
