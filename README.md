@@ -50,6 +50,8 @@ Structured data for edits lives in [`data/catalog.json`](data/catalog.json).
 - [Character.AI](https://character.ai/) — User-created character chatbots and roleplay conversations.
 - [Jev AI Tools](https://jevaitools.com/) — Independent directory of 561 Jev AI / TypeSafe System One SDKs, agents, and tooling projects. **Maintainer**
 
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat assistant, no sign-up needed. Free models S1 Mini, S1, S1 Pro, S2, Coder, S3; premium S4, S4.1. Also Seb AI Studio at /webstudio. API with Bearer/X-API-Key auth, tool calling and reasoning supported. Models trained by Seb AI Inc.
+
 ## Coding & developer tools
 
 - [Cursor](https://cursor.com/) — AI-native code editor with agentic edits, chat, and multi-file refactors.
